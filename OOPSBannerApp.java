@@ -9,7 +9,7 @@
 
 // Extend the user story 4 to further develop the OOPS Banner Application by 
 // not only using String arrays to hold banner lines and printing them in a 
-// loop. But also by defining and populating the array in a more concise way 
+// loop.  But also by defining and populating the array in a more concise way 
 // at the time of declaration using String.join() method to create each line 
 // of the banner.
 
